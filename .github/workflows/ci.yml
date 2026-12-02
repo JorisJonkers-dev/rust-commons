@@ -27,7 +27,7 @@ jobs:
       # Cargo, Python and npm packages come through the estate's package proxy, which never serves
       # a version published less than 7 days ago (JorisJonkers-dev/workspace#167). A pull request
       # from a fork gets no secret, and then this step does nothing.
-      - uses: JorisJonkers-dev/github-workflows/actions/setup-package-proxy@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+      - uses: JorisJonkers-dev/github-workflows/actions/setup-package-proxy@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
         with:
           token: ${{ secrets.PACKAGES_PROXY_TOKEN }}
 
