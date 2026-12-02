@@ -21,4 +21,4 @@ permissions:
 
 jobs:
   repository-hygiene:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/repository-hygiene-guard.yml@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/repository-hygiene-guard.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
