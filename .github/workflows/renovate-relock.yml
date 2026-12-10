@@ -1,0 +1,19 @@
+# Locks a Renovate vulnerability fix that the 7-day release age in this repository's Cargo or uv
+# config refuses, and takes the uv exemptions out again after 7 days (github-workflows:
+# docs/renovate-relock.md).
+name: Renovate Relock
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  relock:
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/renovate-relock.yml@v1
+    secrets:
+      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
+      RELEASE_APP_ID: ${{ secrets.RELEASE_APP_ID }}
+      RELEASE_APP_PRIVATE_KEY: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
