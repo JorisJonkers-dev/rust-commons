@@ -39,4 +39,3 @@
     'secrets':
       'PROJECT_AUTOMATION_APP_ID': '${{ secrets.RELEASE_APP_ID }}'
       'PROJECT_AUTOMATION_APP_PRIVATE_KEY': '${{ secrets.RELEASE_APP_PRIVATE_KEY }}'
-      'PACKAGES_PROXY_TOKEN': '${{ secrets.PACKAGES_PROXY_TOKEN }}'
