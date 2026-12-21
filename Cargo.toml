@@ -22,13 +22,13 @@ http = "=1.6.0"
 reqwest = { version = "=0.13.5", default-features = false, features = ["rustls"], optional = true }
 ring = "=0.17.14"
 serde_json = "=1.0.157"
-tokio = { version = "=1.54.1", features = ["sync"] }
+tokio = { version = "=1.54.2", features = ["sync"] }
 tower-layer = "=0.3.3"
 tower-service = "=0.3.3"
 
 [dev-dependencies]
 humantime = "=2.4.0"
-tokio = { version = "=1.54.1", features = ["macros", "rt-multi-thread", "net", "io-util"] }
+tokio = { version = "=1.54.2", features = ["macros", "rt-multi-thread", "net", "io-util"] }
 tower = { version = "=0.5.3", features = ["util"] }
 
 [features]
